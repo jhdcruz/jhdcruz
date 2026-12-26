@@ -25,7 +25,7 @@ importers:
         version: 3.7.8
       '@tabler/icons-react':
         specifier: ^3.34.0
-        version: 3.59.0(react@19.3.1)
+        version: 3.62.0(react@19.3.1)
       '@tailwindcss/vite':
         specifier: ^4.1.10
         version: 4.3.5(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -1661,13 +1661,13 @@ packages:
       oxlint:
         optional: true
 
-  '@tabler/icons-react@3.59.0':
-    resolution: {integrity: sha512-k/S/Zg63ev0F4OjJba7GmwYizExSORBFmE/iMf5ZJeQa8EycCoMOBWNBL8uxVDqBm2jOTY4qniOoRswVN+Cllw==}
+  '@tabler/icons-react@3.62.0':
+    resolution: {integrity: sha512-dUnf3UBlla14pFLC6m+Z7ar3ybIRV0bS3XQVmtTORXX63vR5LF2Dy4146ONomirARg+A9ejUUwotosfs/kCczg==}
     peerDependencies:
       react: '>= 16'
 
-  '@tabler/icons@3.59.0':
-    resolution: {integrity: sha512-NKtHK6GgS2Q6ZwG7PuWyW4omrB57EgxfU202OM6SH6HYff176egrf9k990Q9Ccz7FODPfEMMaA+iPqN6jNiM+w==}
+  '@tabler/icons@3.62.0':
+    resolution: {integrity: sha512-GAnd989Zdn/Vsdddi2qTyMYrAjCcdkU2+Wmct2YCU4VOJEbYO0f4jbK2GnuQLsCFCezcTV/IHe3o8WteVNgSSg==}
 
   '@tailwindcss/node@4.3.5':
     resolution: {integrity: sha512-yT53FzV4ke0cr/BguDxhWMpm5MJu1O2muzk+tKw6lKHjODAsYArBbWwFbJiaksfzFv1tpkO9QHGzmfs1hJT66g==}
@@ -5633,12 +5633,12 @@ snapshots:
     optionalDependencies:
       eslint: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
 
-  '@tabler/icons-react@3.59.0(react@19.3.1)':
+  '@tabler/icons-react@3.62.0(react@19.3.1)':
     dependencies:
-      '@tabler/icons': 3.59.0
+      '@tabler/icons': 3.62.0
       react: 19.3.1
 
-  '@tabler/icons@3.59.0': {}
+  '@tabler/icons@3.62.0': {}
 
   '@tailwindcss/node@4.3.5':
     dependencies:
